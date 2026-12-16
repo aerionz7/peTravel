@@ -1,0 +1,82 @@
+.main {
+  padding-block: 36px;
+}
+
+.panel {
+  padding: 24px;
+  border: 1px solid #dbeafe;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(13, 71, 161, 0.05);
+}
+
+.header {
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.titulo {
+  font-size: 1.25rem;
+  color: #1e3a8a;
+}
+
+.contador {
+  --badge-bg: #ecfdf5;
+  --badge-color: #15803d;
+  --badge-height: auto;
+  padding: 4px 10px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(250px, 100%), 1fr));
+  gap: 18px;
+}
+
+.mascotaBanner {
+  margin-bottom: 24px;
+  padding: 20px 28px;
+  background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+  border: 1px solid #bfdbfe;
+  border-radius: 16px;
+  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.08);
+}
+
+.bannerTitulo {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #1e3a8a;
+  margin-bottom: 4px;
+}
+
+.bannerTexto {
+  font-size: 0.95rem;
+  color: #334155;
+}
+
+@media (max-width: 36em) {
+  .main {
+    padding-block: 20px;
+  }
+
+  .panel {
+    padding: 16px;
+  }
+
+  .mascotaBanner {
+    padding: 16px 18px;
+    margin-bottom: 16px;
+  }
+
+  .bannerTitulo {
+    font-size: 1.05rem;
+  }
+
+  .bannerTexto {
+    font-size: 0.9rem;
+  }
+}

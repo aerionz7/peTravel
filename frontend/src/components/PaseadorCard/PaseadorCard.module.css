@@ -1,0 +1,62 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  transition: all 0.2s ease;
+
+  &:hover {
+    background: #fff;
+    border-color: #93c5fd;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 14px rgba(37, 99, 235, 0.08);
+  }
+
+  & h3 {
+    margin: 0;
+    font-size: 1.2rem;
+    color: #1e3a8a;
+  }
+
+  & small {
+    display: block;
+    color: #64748b;
+  }
+
+  & p {
+    flex: 1;
+    margin: 0;
+    font-size: 0.95rem;
+    font-style: italic;
+    color: #475569;
+  }
+
+  & [class*="Avatar-root"] {
+    border: 2px solid #bfdbfe;
+  }
+
+}
+
+.badges > * {
+  text-transform: none;
+}
+
+.verPerfil {
+  --button-bg: #ffffff;
+  --button-color: #111827;
+  --button-bd: 1px solid #111827;
+  --button-hover: #111827 !important;
+  --button-hover-color: #ffffff !important;
+  --button-radius: 6px;
+  font-weight: 600;
+}
+
+.agendar {
+  --button-bg: #1455b5;
+  --button-color: #ffffff;
+  --button-hover: #2b65bc;
+  --button-radius: 6px;
+  font-weight: 600;
+}

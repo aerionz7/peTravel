@@ -1,0 +1,110 @@
+.navbar {
+  padding: 16px 0;
+  background: linear-gradient(135deg, #0d47a1 0%, #1e40af 100%);
+  box-shadow: 0 4px 12px rgba(13, 71, 161, 0.15);
+}
+
+.brandLink {
+  text-decoration: none;
+}
+
+.titulo {
+  font-size: 2.2rem;
+  letter-spacing: -0.5px;
+  color: #ffffff;
+}
+
+.subtitulo {
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: #93c5fd;
+}
+
+.paw {
+  margin-right: 8px;
+  filter: brightness(0) invert(1);
+}
+
+.travel {
+  color: #38bdf8;
+}
+
+.userInfo {
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 0.95rem;
+  white-space: nowrap;
+}
+
+.userRole {
+  color: #bfdbfe;
+  font-weight: 400;
+}
+
+.accountActions {
+  flex-wrap: nowrap;
+}
+
+.menuButton {
+  border: 1px solid rgba(255, 255, 255, 0.42);
+  background-color: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+}
+
+.menuButton:hover {
+  background-color: rgba(255, 255, 255, 0.22);
+}
+
+.chevron {
+  font-size: 0.8rem;
+}
+
+.logoutButton {
+  white-space: nowrap;
+}
+
+@media (max-width: 48em) {
+  .navbar {
+    padding: 12px 0;
+  }
+
+  .topRow {
+    row-gap: 10px;
+  }
+
+  .titulo {
+    font-size: 1.65rem;
+  }
+
+  .subtitulo {
+    font-size: 0.85rem;
+  }
+
+  .accountActions {
+    width: 100%;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .userInfo {
+    white-space: normal;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 36em) {
+  .subtitulo {
+    display: none;
+  }
+
+  .userInfo {
+    flex-basis: 100%;
+  }
+
+  .guestActions {
+    width: 100%;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+  }
+}

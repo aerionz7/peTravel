@@ -1,0 +1,54 @@
+.filtros {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr));
+  gap: 16px;
+  margin: 24px 0;
+}
+
+.filtro {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 18px;
+  background: #fff;
+  border: 1px solid #dbeafe;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(13, 71, 161, 0.05);
+  color: #1e3a8a;
+  font-size: 0.95rem;
+  font-weight: 600;
+  white-space: nowrap;
+
+  & > :last-child {
+    flex: 1;
+    min-width: 0;
+  }
+
+  & input,
+  & select {
+    background: #f8fafc;
+    border-color: #bfdbfe;
+
+    &:focus {
+      border-color: #2563eb;
+    }
+  }
+}
+
+.filtroSlider {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 6px;
+}
+
+@media (max-width: 36em) {
+  .filtros {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin: 16px 0;
+  }
+
+  .filtro {
+    padding: 10px 14px;
+  }
+}

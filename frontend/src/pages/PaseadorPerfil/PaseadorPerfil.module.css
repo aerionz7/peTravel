@@ -1,0 +1,112 @@
+.perfil {
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(13, 71, 161, 0.05);
+}
+
+.header {
+  --group-gap: 1.5rem;
+  position: relative;
+  padding: 2.5rem 2rem;
+  color: white;
+  background: linear-gradient(135deg, #0d47a1, #1e3a8a);
+}
+
+.headerInfo {
+  min-width: 0;
+  flex: 1;
+}
+
+.header h2 { 
+  margin-bottom: 0.75rem; 
+  font-size: 1.8rem; 
+  font-weight: 700; 
+  color: white; 
+}
+
+.badge {
+  --badge-bg: rgba(255, 255, 255, 0.15);
+  --badge-color: white;
+  --badge-height: auto;
+  padding: 0.3rem 0.8rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-transform: none;
+}
+
+.body {
+  padding: 2rem;
+}
+
+.body h3 {
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #e2e8f0;
+  font-size: 1.05rem;
+  color: #0f172a;
+}
+.descripcion {
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: center;
+  font-size: 1.15rem;
+  font-style: italic;
+  color: #334155;
+}
+
+/* Caja común: items de lista, contacto y reseñas */
+.caja {
+  padding: 1rem;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  color: #475569;
+}
+.contacto { 
+  background: #eff6ff; 
+  border-color: #bfdbfe; 
+  color: #1e3a8a; 
+}
+
+.contacto p {
+  overflow-wrap: anywhere;
+}
+
+.resena p { 
+  margin: 0.5rem 0; 
+}
+
+.resena small { 
+  font-size: 0.8rem; 
+  color: #94a3b8; 
+}
+
+.resena b:last-child { 
+  color: #d97706; 
+}
+
+.volver {
+  font-weight: 600;
+  border: 1px solid #bfdbfe;
+  box-shadow: 0 2px 6px rgba(13, 71, 161, 0.08);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+
+.volver:hover {
+  transform: translateX(-3px);
+  box-shadow: 0 4px 14px rgba(13, 71, 161, 0.18);
+}
+
+@media (max-width: 36em) {
+  .header {
+    padding: 1.5rem 1.25rem;
+    --group-gap: 1rem;
+  }
+
+  .header h2 {
+    font-size: 1.35rem;
+  }
+
+  .body {
+    padding: 1.25rem;
+  }
+}
